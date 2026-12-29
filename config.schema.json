@@ -1,0 +1,260 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://daily-brief.local/config.schema.json",
+  "title": "Daily Brief configuration",
+  "description": "Every adjustable value of Daily Brief. Changes apply from the next edition. Keywords starting with x- are hints for the settings page; validators ignore them.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["edition", "sections", "papers", "keywords", "http", "sources"],
+  "properties": {
+    "keywords": {
+      "type": "object",
+      "title": "Keywords",
+      "description": "Whole words, any capitalisation, matched in headlines and feed summaries. German and English both work. Phrases of several words are allowed.",
+      "additionalProperties": false,
+      "required": ["boosted", "muted", "boost_weight"],
+      "properties": {
+        "boosted": {
+          "type": "array", "uniqueItems": true, "default": [],
+          "title": "Boosted keywords",
+          "description": "Matching stories rank higher within their own section. Boosts never change the front page.",
+          "items": { "type": "string", "minLength": 2, "maxLength": 60 }
+        },
+        "muted": {
+          "type": "array", "uniqueItems": true, "default": [],
+          "title": "Muted keywords",
+          "description": "Matching stories are left out of the paper and listed under “What was left out” with the keyword as the reason.",
+          "items": { "type": "string", "minLength": 2, "maxLength": 60 }
+        },
+        "boost_weight": {
+          "type": "number", "minimum": 0, "maximum": 5, "default": 1,
+          "title": "Boost strength",
+          "description": "A boosted story ranks as if this many more outlets had covered it."
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "title": "Sources",
+      "description": "News feeds, read in this order. When several cover the same story, the headline of the one listed first is shown. Only official RSS/Atom feeds or APIs: pages are never scraped.",
+      "x-item-name": "source",
+      "x-label-from": "name",
+      "x-summary-fields": ["section", "language"],
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "website", "url", "type", "section", "language", "max_items",
+                     "enabled", "paywall", "teaser_allowed", "owner", "funding"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$", "x-pattern-hint": "lowercase letters, digits and hyphens, starting with a letter or digit",
+                  "title": "ID", "description": "Short permanent name, used in the archive. Changing it makes the source count as new." },
+          "name": { "type": "string", "minLength": 1, "maxLength": 60, "title": "Name", "description": "Shown under every headline." },
+          "website": { "type": "string", "pattern": "^https?://", "x-pattern-hint": "a link starting with http:// or https://",
+                       "title": "Website", "description": "The outlet's home page, shown on Sources & method." },
+          "url": { "type": "string", "pattern": "^https?://", "x-pattern-hint": "a link starting with http:// or https://",
+                   "title": "Feed URL", "description": "The official RSS or Atom feed (or API endpoint). Copy it from the publisher's site; never guess one." },
+          "type": { "enum": ["rss", "hn_api"], "default": "rss", "x-enum-titles": { "rss": "RSS or Atom feed", "hn_api": "Hacker News search API" },
+                    "title": "Type", "description": "How the feed is read." },
+          "min_points": { "type": "integer", "minimum": 0, "title": "Minimum points", "description": "Hacker News API only: stories need at least this many points." },
+          "section": { "type": "string", "x-choices-from": "sections", "title": "Section", "description": "Where its stories appear." },
+          "language": { "type": "string", "pattern": "^[a-z]{2}$", "x-pattern-hint": "a two-letter code such as de or en",
+                        "title": "Language", "description": "Two-letter code, shown under every headline (de, en, …)." },
+          "max_items": { "type": "integer", "minimum": 1, "maximum": 200, "default": 30, "title": "Items read at most", "description": "Newest entries read from the feed per run." },
+          "enabled": { "type": "boolean", "default": true, "title": "Enabled", "description": "Disabled sources stay in the list but are not fetched." },
+          "paywall": { "enum": ["free", "partial", "hard", "unknown"], "default": "unknown",
+                       "x-enum-titles": { "free": "Free", "partial": "Some articles paywalled", "hard": "Paywall", "unknown": "Paywall unknown" },
+                       "title": "Paywall", "description": "Shown under every headline." },
+          "teaser_allowed": { "type": "boolean", "default": false, "title": "Show teaser",
+                              "description": "Only if the publisher's terms allow showing and storing its feed summary (cut to the teaser length)." },
+          "owner": { "type": "string", "minLength": 1, "default": "unknown", "title": "Owner",
+                     "description": "Who owns the outlet. Keep “unknown” unless the evidence link says so." },
+          "funding": { "enum": ["public_licence_fee", "commercial_ads_subscriptions", "commercial_ads_events", "trust_reader_ads", "nonprofit_membership", "nonprofit_foundation", "unknown"],
+                       "default": "unknown",
+                       "x-enum-titles": {
+                         "public_licence_fee": "Public licence fee",
+                         "commercial_ads_subscriptions": "Commercial: advertising and subscriptions",
+                         "commercial_ads_events": "Commercial: advertising and events",
+                         "trust_reader_ads": "Trust-owned: readers and advertising",
+                         "nonprofit_membership": "Non-profit: membership organisation",
+                         "nonprofit_foundation": "Non-profit: foundation",
+                         "unknown": "unknown"
+                       },
+                       "title": "Funding", "description": "How the outlet is paid for. Keep “unknown” unless the evidence link says so." },
+          "evidence": { "type": "string", "pattern": "^https?://", "x-pattern-hint": "a link starting with http:// or https://",
+                        "title": "Evidence link", "description": "A page that supports the owner and funding entries." }
+        }
+      }
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 1,
+      "title": "Sections",
+      "description": "News sections in display order. Front-page stories come on top of these limits.",
+      "x-item-name": "section",
+      "x-label-from": "title",
+      "x-summary-fields": ["id"],
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "title", "limit", "window_hours", "front_page"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z][a-z0-9_-]*$", "x-pattern-hint": "lowercase letters, digits, - and _, starting with a letter",
+                  "title": "ID", "description": "Sources refer to their section by this name." },
+          "title": { "type": "string", "minLength": 1, "maxLength": 40, "title": "Title", "description": "Heading shown in the paper." },
+          "limit": { "type": "integer", "minimum": 0, "maximum": 20, "default": 4, "title": "Stories at most", "description": "Maximum stories shown in this section." },
+          "window_hours": { "type": "integer", "minimum": 1, "maximum": 720, "default": 24, "title": "Time window (hours)",
+                            "description": "Only items published within this many hours are considered (24 = one day, 168 = one week)." },
+          "front_page": { "type": "boolean", "default": true, "title": "Can reach the front page", "description": "Whether its stories compete for the front page." }
+        }
+      }
+    },
+    "papers": {
+      "type": "object",
+      "title": "Papers",
+      "description": "Three groups of research papers. A paper that fits several groups is shown once, in the first.",
+      "additionalProperties": false,
+      "required": ["my_field", "trending", "rising"],
+      "properties": {
+        "my_field": {
+          "type": "object",
+          "title": "My field",
+          "description": "New arXiv preprints matching your queries, newest first.",
+          "additionalProperties": false,
+          "required": ["title", "enabled", "limit", "window_days", "queries"],
+          "properties": {
+            "title": { "type": "string", "minLength": 1, "maxLength": 40, "default": "My field", "title": "Heading", "description": "Shown above the group." },
+            "enabled": { "type": "boolean", "default": true, "title": "Show this group", "description": "Turn the whole group on or off." },
+            "limit": { "type": "integer", "minimum": 0, "maximum": 10, "default": 3, "title": "Papers at most", "description": "Maximum papers shown." },
+            "window_days": { "type": "integer", "minimum": 1, "maximum": 60, "default": 7, "title": "Submitted within (days)", "description": "Only papers submitted this recently." },
+            "queries": {
+              "type": "array",
+              "title": "arXiv queries",
+              "description": "Each query is sent to the arXiv API as written.",
+              "x-item-name": "query",
+              "x-label-from": "label",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["label", "query"],
+                "properties": {
+                  "label": { "type": "string", "minLength": 1, "maxLength": 80, "title": "Label", "description": "Shown as the reason a paper was picked." },
+                  "query": { "type": "string", "minLength": 3, "maxLength": 300, "title": "Query",
+                             "description": "arXiv search syntax, e.g. all:\"collaborative SLAM\" or ti:splatting AND cat:cs.RO." }
+                }
+              }
+            }
+          }
+        },
+        "trending": {
+          "type": "object",
+          "title": "Trending in CS",
+          "description": "Papers getting attention on Hugging Face Daily Papers and Hacker News.",
+          "additionalProperties": false,
+          "required": ["title", "enabled", "limit", "window_days", "max_per_category", "found_in_both_bonus", "hn_min_points"],
+          "properties": {
+            "title": { "type": "string", "minLength": 1, "maxLength": 40, "default": "Trending in CS", "title": "Heading", "description": "Shown above the group." },
+            "enabled": { "type": "boolean", "default": true, "title": "Show this group", "description": "Turn the whole group on or off." },
+            "limit": { "type": "integer", "minimum": 0, "maximum": 10, "default": 3, "title": "Papers at most", "description": "Maximum papers shown." },
+            "window_days": { "type": "integer", "minimum": 1, "maximum": 30, "default": 14, "title": "Looked back (days)", "description": "Attention from this many past days counts." },
+            "max_per_category": { "type": "integer", "minimum": 1, "maximum": 10, "default": 1, "title": "Papers per category", "description": "Keeps one research area from filling the group." },
+            "found_in_both_bonus": { "type": "number", "minimum": 0, "maximum": 2, "default": 0.5, "title": "Bonus when on both",
+                                     "description": "Added to the score (each source is scaled to 0–1) when a paper is on Hugging Face and Hacker News." },
+            "hn_min_points": { "type": "integer", "minimum": 0, "maximum": 1000, "default": 20, "title": "Minimum Hacker News points", "description": "Hacker News stories below this are ignored." }
+          }
+        },
+        "rising": {
+          "type": "object",
+          "title": "Rising in CS",
+          "description": "Computer science papers gaining citations quickly, from Semantic Scholar.",
+          "additionalProperties": false,
+          "required": ["title", "enabled", "limit", "weekdays", "min_age_days", "max_age_days", "min_citations", "max_per_category", "require_arxiv"],
+          "properties": {
+            "title": { "type": "string", "minLength": 1, "maxLength": 40, "default": "Rising in CS", "title": "Heading", "description": "Shown above the group." },
+            "enabled": { "type": "boolean", "default": true, "title": "Show this group", "description": "Turn the whole group on or off." },
+            "limit": { "type": "integer", "minimum": 0, "maximum": 10, "default": 3, "title": "Papers at most", "description": "Maximum papers shown." },
+            "weekdays": {
+              "type": "array", "uniqueItems": true, "default": ["monday"],
+              "title": "Shown on", "description": "Citation counts change slowly, so once a week is enough.",
+              "items": { "enum": ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"] }
+            },
+            "min_age_days": { "type": "integer", "minimum": 0, "maximum": 3650, "default": 60, "title": "Minimum age (days)", "description": "Younger papers have too few citations to compare." },
+            "max_age_days": { "type": "integer", "minimum": 1, "maximum": 3650, "default": 365, "title": "Maximum age (days)", "description": "Older papers are no longer “rising”." },
+            "min_citations": { "type": "integer", "minimum": 0, "default": 10, "title": "Minimum citations", "description": "Papers need at least this many citations." },
+            "max_per_category": { "type": "integer", "minimum": 1, "maximum": 10, "default": 1, "title": "Papers per category", "description": "Keeps one research area from filling the group." },
+            "require_arxiv": { "type": "boolean", "default": true, "title": "Only papers on arXiv", "description": "Skips papers without an arXiv version, so every link is free to read." }
+          }
+        }
+      }
+    },
+    "edition": {
+      "type": "object",
+      "title": "Edition",
+      "description": "How an edition is put together.",
+      "additionalProperties": false,
+      "required": ["timezone", "front_page", "max_per_source_in_section", "repeat_lookback_days",
+                   "candidate_retention_days", "dedupe", "reading", "teaser_max_chars"],
+      "properties": {
+        "timezone": { "type": "string", "minLength": 1, "default": "Europe/Berlin", "title": "Time zone", "description": "Edition dates use this IANA time zone." },
+        "front_page": {
+          "type": "object",
+          "title": "Front page",
+          "description": "The biggest stories across sections that can reach the front page. They are not repeated below. Boosts never apply here.",
+          "additionalProperties": false,
+          "required": ["size", "max_per_source"],
+          "properties": {
+            "size": { "type": "integer", "minimum": 0, "maximum": 5, "default": 3, "title": "Front-page stories", "description": "One lead and the rest secondary." },
+            "max_per_source": { "type": "integer", "minimum": 1, "maximum": 5, "default": 1, "title": "Stories per outlet", "description": "How many front-page stories may come from one outlet." }
+          }
+        },
+        "max_per_source_in_section": { "type": "integer", "minimum": 1, "maximum": 10, "default": 2, "title": "Stories per outlet in a section", "description": "Stops one outlet from filling a section." },
+        "repeat_lookback_days": { "type": "integer", "minimum": 1, "maximum": 365, "default": 30, "title": "Never repeat within (days)", "description": "Items shown in an edition this recently are never shown again." },
+        "candidate_retention_days": { "type": "integer", "minimum": 1, "maximum": 60, "default": 14, "title": "Keep “What was left out” (days)", "description": "Older candidate lists are deleted." },
+        "dedupe": {
+          "type": "object",
+          "title": "Duplicate detection",
+          "description": "Two items are the same story if their links match or their headlines share enough words.",
+          "additionalProperties": false,
+          "required": ["title_overlap", "min_shared_words"],
+          "properties": {
+            "title_overlap": { "type": "number", "minimum": 0.3, "maximum": 1, "default": 0.6, "title": "Headline overlap", "description": "Share of the shorter headline's words that must match (0.6 = 60%)." },
+            "min_shared_words": { "type": "integer", "minimum": 1, "maximum": 10, "default": 3, "title": "Shared words", "description": "Minimum number of matching meaningful words." }
+          }
+        },
+        "reading": {
+          "type": "object",
+          "title": "Skim-time estimate",
+          "description": "Used for the “About N min to skim” line.",
+          "additionalProperties": false,
+          "required": ["seconds_per_story", "seconds_per_teaser", "seconds_per_paper"],
+          "properties": {
+            "seconds_per_story": { "type": "number", "minimum": 1, "maximum": 120, "default": 12, "title": "Seconds per story", "description": "To read a headline and its details." },
+            "seconds_per_teaser": { "type": "number", "minimum": 0, "maximum": 120, "default": 6, "title": "Extra seconds per teaser", "description": "Added when a story has a teaser." },
+            "seconds_per_paper": { "type": "number", "minimum": 1, "maximum": 120, "default": 15, "title": "Seconds per paper", "description": "To read a paper's title and details." }
+          }
+        },
+        "teaser_max_chars": { "type": "integer", "minimum": 0, "maximum": 200, "default": 200, "title": "Teaser length (characters)", "description": "Teasers are cut to this length; never more than 200." }
+      }
+    },
+    "http": {
+      "type": "object",
+      "title": "Network",
+      "description": "How politely the fetcher talks to publishers.",
+      "additionalProperties": false,
+      "required": ["user_agent", "timeout_seconds", "retries", "backoff_seconds", "min_interval_seconds", "host_intervals"],
+      "properties": {
+        "user_agent": { "type": "string", "minLength": 10, "title": "User-Agent", "description": "Tells publishers who is fetching. Include a link to your repository." },
+        "timeout_seconds": { "type": "number", "minimum": 1, "maximum": 120, "default": 20, "title": "Timeout (seconds)", "description": "Give up on a request after this long." },
+        "retries": { "type": "integer", "minimum": 0, "maximum": 5, "default": 2, "title": "Retries", "description": "Extra attempts after a timeout, a 429 or a 5xx answer." },
+        "backoff_seconds": { "type": "number", "minimum": 0, "maximum": 60, "default": 3, "title": "Wait before retrying (seconds)", "description": "Doubles with each retry. A Retry-After header from the server wins." },
+        "min_interval_seconds": { "type": "number", "minimum": 0, "maximum": 30, "default": 1, "title": "Pause per host (seconds)", "description": "Minimum time between two requests to the same host." },
+        "host_intervals": {
+          "type": "object",
+          "title": "Pauses for specific hosts",
+          "description": "Host name and seconds, for sites that ask for more time (arXiv asks for 3).",
+          "additionalProperties": { "type": "number", "minimum": 0, "maximum": 60 }
+        }
+      }
+    }
+  }
+}

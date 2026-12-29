@@ -1,0 +1,18 @@
+[project]
+name = "daily-brief"
+version = "1.0.0"
+description = "A personal morning newspaper built from RSS feeds and public APIs, with full source transparency."
+requires-python = ">=3.12"
+license = { text = "MIT" }
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["RUF001", "SIM905"]  # typographic quotes are intended; word lists read better as split strings
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

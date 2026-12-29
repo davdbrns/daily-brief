@@ -1,0 +1,9 @@
+{
+  "total": 4,
+  "data": [
+    {"paperId": "p1", "title": "Old Book Reissued", "externalIds": {"DOI": "10.1/x"}, "publicationDate": "2026-06-01", "citationCount": 900, "venue": "", "authors": []},
+    {"paperId": "p2", "title": "Fast Riser", "externalIds": {"ArXiv": "2607.11111"}, "publicationDate": "2026-07-01", "citationCount": 120, "venue": "NeurIPS", "authors": [{"name": "R. Riser"}]},
+    {"paperId": "p3", "title": "Slow Riser", "externalIds": {"ArXiv": "2601.22222"}, "publicationDate": "2026-01-15", "citationCount": 130, "venue": "", "authors": []},
+    {"paperId": "p4", "title": "Too New", "externalIds": {"ArXiv": "2612.33333"}, "publicationDate": "2026-12-01", "citationCount": 50, "venue": "", "authors": []}
+  ]
+}

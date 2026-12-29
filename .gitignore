@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Generated for the website: the archive lives on the `data` branch, never on main,
+# and config.json / config.schema.json are exported from config.yaml at deploy time
+site/data/
+site/config.json
+site/config.schema.json
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.tmp

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sources &amp; method · Daily Brief</title>
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/common.js" defer></script>
+  <script src="js/sources.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead masthead-small">
+    <p class="nameplate-small"><a href="./">Daily Brief</a></p>
+    <nav class="site-nav" aria-label="Site">
+      <a href="./">Today</a>
+      <a href="search.html">Search</a>
+      <a href="saved.html">Saved</a>
+      <a href="sources.html" aria-current="page">Sources &amp; method</a>
+      <a href="settings.html">Settings</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <h1 class="page-title">Sources &amp; method</h1>
+    <p class="page-intro">Where every headline comes from, who owns each outlet, and the exact rules that decide what makes the paper. The numbers below come from the current configuration<span id="config-version"></span>.</p>
+
+    <section class="prose" aria-labelledby="rules-title">
+      <h2 id="rules-title" class="section-title">How stories are chosen</h2>
+      <ol id="rules"></ol>
+
+      <h2 class="section-title">Coverage shows reach, not truth</h2>
+      <p>A story “reported by 3 sources” has reached more newsrooms. That does not make it more accurate or more important: outlets often rewrite the same news agency report (dpa, Reuters, AP), so three headlines can rest on one original source. Read the coverage count as a measure of attention.</p>
+
+      <h2 class="section-title">Papers</h2>
+      <ul id="paper-rules"></ul>
+      <p>Scores show attention on one platform: upvotes, points or citations. They are not a judgement of quality, and arXiv papers are preprints that may not have been peer reviewed.</p>
+
+      <h2 class="section-title">What is stored</h2>
+      <p>For each item: title, link, source, publication time and language. A teaser of up to 200 characters is stored only where the publisher's terms allow it. No full text and no images. If a feed gives no time, the page says “time not provided”; the fetch time is never used instead.</p>
+    </section>
+
+    <section aria-labelledby="news-sources-title">
+      <h2 id="news-sources-title" class="section-title">News sources</h2>
+      <p class="page-intro">Owner and funding are only filled in where a linked page supports them; otherwise they say “unknown”. “Last successful fetch” comes from the most recent run.</p>
+      <div id="news-sources"></div>
+    </section>
+
+    <section aria-labelledby="paper-sources-title">
+      <h2 id="paper-sources-title" class="section-title">Paper sources</h2>
+      <div class="source-list" id="paper-sources"></div>
+    </section>
+
+    <p id="status" class="status" role="status"></p>
+  </main>
+
+  <footer class="site-footer">
+    <p>Configuration lives in config.yaml in the repository. Changes apply from the next edition.</p>
+  </footer>
+</body>
+</html>

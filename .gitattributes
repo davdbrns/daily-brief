@@ -1,0 +1,4 @@
+# Store text with LF everywhere (CI runs on Linux); keep binary files untouched.
+* text=auto eol=lf
+*.woff2 binary
+*.png binary

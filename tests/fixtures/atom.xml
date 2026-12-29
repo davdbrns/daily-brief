@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Synthetic Atom fixture modelled on a typical tech news feed. -->
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Example Tech</title>
+  <id>https://tech.example.com/</id>
+  <updated>2026-12-29T07:00:00+01:00</updated>
+  <entry>
+    <title type="html">Neue Chips: Hersteller kündigt &lt;em&gt;schnellere&lt;/em&gt; Prozessoren an</title>
+    <link rel="alternate" href="https://tech.example.com/chips-2027" />
+    <id>urn:uuid:1</id>
+    <published>2026-12-29T06:45:00+01:00</published>
+    <updated>2026-12-29T06:50:00+01:00</updated>
+    <summary>Die Prozessoren sollen im Frühjahr erscheinen.</summary>
+  </entry>
+  <entry>
+    <title>Robotik-Startup sammelt Millionen ein</title>
+    <link rel="alternate" href="https://tech.example.com/robotik" />
+    <id>urn:uuid:2</id>
+    <updated>2026-12-28T22:15:00Z</updated>
+  </entry>
+</feed>

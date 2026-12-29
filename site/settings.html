@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Settings · Daily Brief</title>
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/common.js" defer></script>
+  <script src="js/configtools.js" defer></script>
+  <script src="js/settings.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to settings</a>
+  <header class="masthead masthead-small">
+    <p class="nameplate-small"><a href="./">Daily Brief</a></p>
+    <nav class="site-nav" aria-label="Site">
+      <a href="./">Today</a>
+      <a href="search.html">Search</a>
+      <a href="saved.html">Saved</a>
+      <a href="sources.html">Sources &amp; method</a>
+      <a href="settings.html" aria-current="page">Settings</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1" class="settings">
+    <h1 class="page-title">Settings</h1>
+    <p class="page-intro">This is the control room for <code>config.yaml</code>. Changes apply from the <strong>next edition</strong>; published editions never change. Nothing you do here is sent anywhere. To save, you copy the new config into GitHub yourself, so this page never asks for a GitHub token.</p>
+
+    <nav class="toc" aria-label="Settings sections">
+      <a href="#display">Display</a>
+      <a href="#save">Your changes</a>
+      <a href="#tester">Keyword tester</a>
+      <span id="toc-groups"></span>
+    </nav>
+
+    <section class="settings-group" id="display" aria-labelledby="display-title">
+      <h2 id="display-title" class="section-title">Display</h2>
+      <p class="group-intro">Saved instantly, only in this browser. Not part of config.yaml.</p>
+      <div class="form">
+        <fieldset class="choice">
+          <legend>Theme</legend>
+          <label><input type="radio" name="theme" value="system"> Same as the device</label>
+          <label><input type="radio" name="theme" value="light"> Light</label>
+          <label><input type="radio" name="theme" value="dark"> Dark</label>
+        </fieldset>
+        <fieldset class="choice">
+          <legend>Text size</legend>
+          <label><input type="radio" name="textsize" value="0.9"> Smaller</label>
+          <label><input type="radio" name="textsize" value="1"> Normal</label>
+          <label><input type="radio" name="textsize" value="1.15"> Larger</label>
+          <label><input type="radio" name="textsize" value="1.3"> Largest</label>
+        </fieldset>
+      </div>
+      <p class="saved-note" id="display-status" role="status"></p>
+    </section>
+
+    <section class="settings-group" id="save" aria-labelledby="save-title">
+      <h2 id="save-title" class="section-title">Your changes</h2>
+      <p id="draft-note" class="edition-note" hidden></p>
+      <p id="change-count" class="change-count"></p>
+      <ul id="change-list" class="change-list"></ul>
+      <p id="reading" class="reading"></p>
+
+      <div id="error-summary" class="error-summary" hidden>
+        <h3>Fix these before saving</h3>
+        <ul id="error-list"></ul>
+      </div>
+
+      <ol class="save-steps">
+        <li>
+          <button class="button" type="button" id="copy">Copy config</button>
+          <span id="copy-status" role="status"></span>
+        </li>
+        <li id="edit-step"></li>
+        <li>GitHub checks the new config and test-fetches every new or edited source. A source whose feed fails is skipped by the fetcher until it works. Your changes apply from the next edition.</li>
+      </ol>
+
+      <div class="actions">
+        <button class="button secondary" type="button" id="discard">Discard changes</button>
+        <button class="button secondary" type="button" id="reset">Reset to defaults</button>
+      </div>
+      <p class="help">Your draft is kept in this browser until you discard it or the published config matches it.</p>
+
+      <details class="yaml-preview" id="preview">
+        <summary>Preview config.yaml</summary>
+        <pre id="yaml" tabindex="0"></pre>
+      </details>
+    </section>
+
+    <section class="settings-group" id="tester" aria-labelledby="tester-title">
+      <h2 id="tester-title" class="section-title">Keyword tester</h2>
+      <p class="group-intro">Try a keyword against every headline of the last 14 days, shown or left out, before you boost or mute it. Feed summaries are not stored, so only headlines and teasers are searched; the fetcher also checks summaries and may match a few more.</p>
+      <form class="form" id="tester-form">
+        <label class="wide">Keyword or phrase
+          <input type="search" id="tester-input" autocomplete="off" placeholder="e.g. Bundestag or machine learning">
+        </label>
+        <div class="actions wide">
+          <button class="button" type="submit">Test</button>
+          <button class="button secondary" type="button" id="tester-boost">Add to boosted</button>
+          <button class="button secondary" type="button" id="tester-mute">Add to muted</button>
+        </div>
+      </form>
+      <p id="tester-status" class="result-count" role="status"></p>
+      <ul id="tester-results" class="tester-results"></ul>
+    </section>
+
+    <form id="config-form" class="config-form" novalidate></form>
+  </main>
+
+  <div class="savebar" id="savebar" role="region" aria-label="Unsaved changes">
+    <span id="savebar-text">No unsaved changes</span>
+    <a href="#save">Review and save</a>
+  </div>
+
+  <footer class="site-footer">
+    <p>Settings are checked against <a href="config.schema.json">config.schema.json</a>, the same rules the fetcher and CI use.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,4 @@
+feedparser==6.0.14
+jsonschema==4.26.0
+PyYAML==6.0.5
+tzdata==2026.6

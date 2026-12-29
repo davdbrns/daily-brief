@@ -1,0 +1,7 @@
+{
+  "hits": [
+    {"objectID": "1", "title": "Paper B explained", "url": "https://arxiv.org/abs/2612.00011v3", "points": 300},
+    {"objectID": "2", "title": "Paper D", "url": "https://arxiv.org/pdf/2612.00013.pdf", "points": 150},
+    {"objectID": "3", "title": "Not a paper", "url": "https://example.com/blog", "points": 900}
+  ]
+}

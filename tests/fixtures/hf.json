@@ -1,0 +1,6 @@
+[
+  {"publishedAt": "2026-12-28T19:00:00.000Z", "paper": {"id": "2612.00010", "title": "Paper A", "upvotes": 80, "authors": [{"name": "A. Author"}]}},
+  {"publishedAt": "2026-12-27T19:00:00.000Z", "paper": {"id": "2612.00011", "title": "Paper B", "upvotes": 40, "authors": []}},
+  {"publishedAt": "2026-12-26T19:00:00.000Z", "paper": {"id": "2612.00012", "title": "Paper C", "upvotes": 20, "authors": []}},
+  {"publishedAt": "2026-11-01T19:00:00.000Z", "paper": {"id": "2611.00099", "title": "Too old", "upvotes": 500, "authors": []}}
+]

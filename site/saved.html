@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saved · Daily Brief</title>
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/common.js" defer></script>
+  <script src="js/saved.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to saved items</a>
+  <header class="masthead masthead-small">
+    <p class="nameplate-small"><a href="./">Daily Brief</a></p>
+    <nav class="site-nav" aria-label="Site">
+      <a href="./">Today</a>
+      <a href="search.html">Search</a>
+      <a href="saved.html" aria-current="page">Saved</a>
+      <a href="sources.html">Sources &amp; method</a>
+      <a href="settings.html">Settings</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <h1 class="page-title">Saved</h1>
+    <p class="page-intro">Items you saved are stored only in this browser (localStorage). Export them to keep a copy or move them to another device.</p>
+
+    <div class="actions">
+      <button class="button" type="button" id="export">Export as JSON</button>
+      <label class="button secondary" for="import-file">Import JSON</label>
+      <input type="file" id="import-file" accept="application/json,.json" class="visually-hidden">
+    </div>
+
+    <p id="status" class="result-count" role="status"></p>
+    <div class="results" id="results"></div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Nothing on this page leaves your browser unless you export it.</p>
+  </footer>
+</body>
+</html>

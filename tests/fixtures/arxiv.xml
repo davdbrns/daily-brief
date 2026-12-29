@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic arXiv API response; IDs and names are invented. -->
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:arxiv="http://arxiv.org/schemas/atom">
+  <title>arXiv Query</title>
+  <entry>
+    <id>http://arxiv.org/abs/2612.00001v2</id>
+    <published>2026-12-27T10:00:00Z</published>
+    <title>Collaborative Gaussian Splatting SLAM for Robot Teams</title>
+    <author><name>Ada Example</name></author>
+    <author><name>Ben Sample</name></author>
+    <arxiv:primary_category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.00002v1</id>
+    <published>2026-12-28T09:00:00Z</published>
+    <title>Multi-Agent SLAM
+      with Sparse Maps</title>
+    <author><name>Chen Placeholder</name></author>
+    <arxiv:primary_category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+  </entry>
+</feed>

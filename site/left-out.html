@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What was left out · Daily Brief</title>
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/common.js" defer></script>
+  <script src="js/left-out.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the list</a>
+  <header class="masthead masthead-small">
+    <p class="nameplate-small"><a href="./">Daily Brief</a></p>
+    <nav class="site-nav" aria-label="Site">
+      <a href="./">Today</a>
+      <a href="search.html">Search</a>
+      <a href="saved.html">Saved</a>
+      <a href="sources.html">Sources &amp; method</a>
+      <a href="settings.html">Settings</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <h1 class="page-title">What was left out</h1>
+    <p class="page-intro" id="intro">Every news item the fetcher saw for this edition but did not show, with the reason. This data is kept for 14 days.</p>
+
+    <form class="form" id="filters">
+      <label>Reason
+        <select id="reason"><option value="">All reasons</option></select>
+      </label>
+      <label>Section
+        <select id="section"><option value="">All sections</option></select>
+      </label>
+      <label class="wide">Search in headlines
+        <input type="search" id="q" autocomplete="off">
+      </label>
+    </form>
+
+    <p id="status" class="result-count" role="status"></p>
+    <div class="results" id="results"></div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Left out does not mean unimportant: limits keep the paper short, and the ranking rules are explained on <a href="sources.html">Sources &amp; method</a>.</p>
+  </footer>
+</body>
+</html>

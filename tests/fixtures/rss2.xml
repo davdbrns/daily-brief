@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic RSS 2.0 fixture modelled on a typical news feed. -->
+<rss version="2.0">
+  <channel>
+    <title>Example News</title>
+    <link>https://news.example.org/</link>
+    <item>
+      <title>Parliament approves new climate budget after long debate</title>
+      <link>https://news.example.org/climate-budget?utm_source=rss&amp;utm_medium=feed</link>
+      <description><![CDATA[<p>The vote ended a <b>three-day</b> session. Critics say the plan is too slow; supporters call it historic &amp; overdue. This sentence is padding so the teaser has to be shortened because it is far longer than the limit of two hundred characters allows.</p>]]></description>
+      <pubDate>Tue, 29 Dec 2026 06:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Storm warning for the North Sea coast</title>
+      <link>https://news.example.org/storm</link>
+      <description>Wind speeds of up to 120 km/h are expected.</description>
+      <pubDate>Tue, 29 Dec 2026 05:10:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Item without a date</title>
+      <link>https://news.example.org/undated</link>
+    </item>
+    <item>
+      <title>Script link must be dropped</title>
+      <link>javascript:alert(1)</link>
+      <pubDate>Tue, 29 Dec 2026 04:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title></title>
+      <link>https://news.example.org/no-title</link>
+    </item>
+  </channel>
+</rss>

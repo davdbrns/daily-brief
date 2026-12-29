@@ -1,0 +1,96 @@
+# Creates the daily edition, commits it to the `data` branch and deploys the site.
+#
+# Schedule: two runs, 03:41 and 04:41 UTC (never on the hour, when GitHub's queue is busiest).
+#   Winter (CET):  04:41 and 05:41   Summer (CEST): 05:41 and 06:41
+# The second run is a backup: it does nothing if today's edition already exists.
+# This leaves at least ~80 minutes for GitHub's scheduling delays before 07:00 in summer.
+name: Edition
+
+on:
+  schedule:
+    - cron: "41 3 * * *"
+    - cron: "41 4 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Rebuild today's edition even if it exists (the edition will show a dated note)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      changed: ${{ steps.build.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+
+      - run: pip install -r requirements-dev.txt
+
+      - name: Lint and test
+        run: |
+          ruff check .
+          pytest
+
+      - name: Check out the data branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          remote="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git ls-remote --exit-code --heads origin data > /dev/null; then
+            git clone --depth 1 --branch data "$remote" site/data
+          else
+            echo "No data branch yet: starting an empty archive."
+            mkdir -p site/data && git -C site/data init -b data && git -C site/data remote add origin "$remote"
+          fi
+
+      - name: Build today's edition
+        id: build
+        run: python -m dailybrief build --data site/data ${{ inputs.force && '--force' || '' }}
+
+      - name: Commit the edition to the data branch
+        if: steps.build.outputs.changed == 'true'
+        working-directory: site/data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Edition $(TZ=Europe/Berlin date +%F) (${{ steps.build.outputs.result }})"
+          git push origin data
+
+      - name: Export the config for the website
+        if: steps.build.outputs.changed == 'true'
+        run: python -m dailybrief export-config --out site
+
+      - name: Upload the site
+        if: steps.build.outputs.changed == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

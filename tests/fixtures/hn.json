@@ -1,0 +1,7 @@
+{
+  "hits": [
+    {"objectID": "4100001", "title": "Show HN: A tiny static newspaper", "url": "https://example.dev/paper", "points": 312, "created_at_i": 1798519800},
+    {"objectID": "4100002", "title": "Ask HN: What are you reading?", "url": null, "points": 250, "created_at_i": 1798516200}
+  ],
+  "nbHits": 2
+}

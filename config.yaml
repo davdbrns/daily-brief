@@ -1,0 +1,337 @@
+# Daily Brief configuration.
+# Every adjustable value lives here and is validated against config.schema.json
+# by the fetcher, by CI and by the settings page. Changes apply from the next edition.
+
+edition:
+  timezone: Europe/Berlin
+  front_page:
+    size: 3                 # biggest stories across all front-page sections
+    max_per_source: 1       # one outlet cannot take the whole front page
+  max_per_source_in_section: 2
+  repeat_lookback_days: 30  # never repeat an item published in this many past days
+  candidate_retention_days: 14
+  dedupe:
+    title_overlap: 0.6      # share of the shorter title's words two headlines must have in common
+    min_shared_words: 3
+  reading:                  # used for the estimated skim time
+    seconds_per_story: 12
+    seconds_per_teaser: 6
+    seconds_per_paper: 15
+  teaser_max_chars: 200
+
+sections:                   # display order; limits are maximums
+  - id: politics
+    title: Politics
+    limit: 5
+    window_hours: 24
+    front_page: true
+  - id: business
+    title: Business
+    limit: 4
+    window_hours: 24
+    front_page: true
+  - id: tech
+    title: Tech
+    limit: 4
+    window_hours: 24
+    front_page: true
+  - id: startups
+    title: Startups
+    limit: 3
+    window_hours: 24
+    front_page: true
+  - id: research
+    title: Research news
+    limit: 2
+    window_hours: 168
+    front_page: false
+
+papers:
+  my_field:
+    title: My field
+    enabled: true
+    limit: 3
+    window_days: 7
+    queries:                # arXiv API search_query syntax
+      - label: gaussian splatting AND SLAM
+        query: 'all:"gaussian splatting" AND all:SLAM'
+      - label: collaborative SLAM
+        query: 'all:"collaborative SLAM"'
+      - label: multi-agent SLAM
+        query: 'all:"multi-agent SLAM"'
+  trending:
+    title: Trending in CS
+    enabled: true
+    limit: 3
+    window_days: 14
+    max_per_category: 1
+    found_in_both_bonus: 0.5  # added to the summed normalized scores
+    hn_min_points: 20
+  rising:
+    title: Rising in CS
+    enabled: true
+    limit: 3
+    weekdays: [monday]
+    min_age_days: 60
+    max_age_days: 365
+    min_citations: 10
+    max_per_category: 1
+    require_arxiv: true     # skips books and records with unreliable dates
+
+keywords:                   # whole words, case-insensitive; boosts never affect the front page
+  boosted: []
+  muted: []
+  boost_weight: 1           # counts like one extra covering source within a section
+
+http:
+  user_agent: "DailyBriefBot/1.0 (personal news digest; +https://github.com/)"
+  timeout_seconds: 20
+  retries: 2
+  backoff_seconds: 3
+  min_interval_seconds: 1   # per host; arXiv asks for at least 3
+  host_intervals:
+    export.arxiv.org: 3
+
+sources:
+  # Politics
+  - id: tagesschau
+    name: tagesschau
+    website: https://www.tagesschau.de
+    url: https://www.tagesschau.de/index~rss2.xml
+    type: rss
+    section: politics
+    language: de
+    max_items: 40
+    enabled: true
+    paywall: free
+    teaser_allowed: false
+    owner: ARD (joint organisation of German public broadcasters)
+    funding: public_licence_fee
+    evidence: https://en.wikipedia.org/wiki/ARD_(broadcaster)
+  - id: deutschlandfunk
+    name: Deutschlandfunk
+    website: https://www.deutschlandfunk.de
+    url: https://www.deutschlandfunk.de/nachrichten-100.rss
+    type: rss
+    section: politics
+    language: de
+    max_items: 40
+    enabled: true
+    paywall: free
+    teaser_allowed: false
+    owner: Deutschlandradio
+    funding: unknown
+    evidence: https://en.wikipedia.org/wiki/Deutschlandfunk
+  - id: bbc-world
+    name: BBC News
+    website: https://www.bbc.com/news/world
+    url: https://feeds.bbci.co.uk/news/world/rss.xml
+    type: rss
+    section: politics
+    language: en
+    max_items: 40
+    enabled: true
+    paywall: free
+    teaser_allowed: false
+    owner: British Broadcasting Corporation
+    funding: public_licence_fee
+    evidence: https://en.wikipedia.org/wiki/BBC_News
+  - id: guardian-world
+    name: The Guardian
+    website: https://www.theguardian.com/world
+    url: https://www.theguardian.com/world/rss
+    type: rss
+    section: politics
+    language: en
+    max_items: 40
+    enabled: true
+    paywall: free
+    teaser_allowed: false
+    owner: Guardian Media Group, owned by the Scott Trust Limited
+    funding: unknown
+    evidence: https://en.wikipedia.org/wiki/Scott_Trust_Limited
+  # Business
+  - id: tagesschau-wirtschaft
+    name: tagesschau
+    website: https://www.tagesschau.de/wirtschaft
+    url: https://www.tagesschau.de/wirtschaft/index~rss2.xml
+    type: rss
+    section: business
+    language: de
+    max_items: 30
+    enabled: true
+    paywall: free
+    teaser_allowed: false
+    owner: ARD (joint organisation of German public broadcasters)
+    funding: public_licence_fee
+    evidence: https://en.wikipedia.org/wiki/ARD_(broadcaster)
+  - id: bbc-business
+    name: BBC News
+    website: https://www.bbc.com/business
+    url: https://feeds.bbci.co.uk/news/business/rss.xml
+    type: rss
+    section: business
+    language: en
+    max_items: 30
+    enabled: true
+    paywall: free
+    teaser_allowed: false
+    owner: British Broadcasting Corporation
+    funding: public_licence_fee
+    evidence: https://en.wikipedia.org/wiki/BBC_News
+  - id: handelsblatt
+    name: Handelsblatt
+    website: https://www.handelsblatt.com
+    url: https://feeds.cms.handelsblatt.com/schlagzeilen
+    type: rss
+    section: business
+    language: de
+    max_items: 30
+    enabled: true
+    paywall: partial
+    teaser_allowed: false
+    owner: Handelsblatt GmbH (Handelsblatt Media Group, DvH Medien)
+    funding: commercial_ads_subscriptions
+    evidence: https://www.handelsblatt.com/impressum/
+  - id: cnbc-business
+    name: CNBC
+    website: https://www.cnbc.com/business/
+    url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147
+    type: rss
+    section: business
+    language: en
+    max_items: 30
+    enabled: true
+    paywall: partial
+    teaser_allowed: false
+    owner: Versant
+    funding: unknown
+    evidence: https://en.wikipedia.org/wiki/CNBC
+  # Tech
+  - id: heise
+    name: heise online
+    website: https://www.heise.de
+    url: https://www.heise.de/rss/heise-atom.xml
+    type: rss
+    section: tech
+    language: de
+    max_items: 40
+    enabled: true
+    paywall: partial
+    teaser_allowed: true
+    owner: "Heise Medien GmbH & Co. KG (Heise Gruppe)"
+    funding: commercial_ads_subscriptions
+    evidence: https://www.heise.de/impressum.html
+  - id: arstechnica
+    name: Ars Technica
+    website: https://arstechnica.com
+    url: https://feeds.arstechnica.com/arstechnica/index
+    type: rss
+    section: tech
+    language: en
+    max_items: 30
+    enabled: true
+    paywall: free
+    teaser_allowed: false
+    owner: Condé Nast
+    funding: commercial_ads_subscriptions
+    evidence: https://en.wikipedia.org/wiki/Ars_Technica
+  - id: theverge
+    name: The Verge
+    website: https://www.theverge.com
+    url: https://www.theverge.com/rss/index.xml
+    type: rss
+    section: tech
+    language: en
+    max_items: 30
+    enabled: true
+    paywall: partial
+    teaser_allowed: false
+    owner: PMX Global, LLC (Penske Media Corporation)
+    funding: commercial_ads_subscriptions
+    evidence: https://en.wikipedia.org/wiki/The_Verge
+  - id: hackernews
+    name: Hacker News
+    website: https://news.ycombinator.com
+    url: https://hn.algolia.com/api/v1/search
+    type: hn_api
+    min_points: 200
+    section: tech
+    language: en
+    max_items: 30
+    enabled: true
+    paywall: unknown
+    teaser_allowed: false
+    owner: Y Combinator
+    funding: unknown
+    evidence: https://en.wikipedia.org/wiki/Hacker_News
+  # Startups
+  - id: techcrunch
+    name: TechCrunch
+    website: https://techcrunch.com
+    url: https://techcrunch.com/feed/
+    type: rss
+    section: startups
+    language: en
+    max_items: 30
+    enabled: true
+    paywall: free
+    teaser_allowed: true
+    owner: Regent LP (TechCrunch Media LLC)
+    funding: unknown
+    evidence: https://en.wikipedia.org/wiki/TechCrunch
+  - id: sifted
+    name: Sifted
+    website: https://sifted.eu
+    url: https://sifted.eu/feed
+    type: rss
+    section: startups
+    language: en
+    max_items: 30
+    enabled: true
+    paywall: partial
+    teaser_allowed: false
+    owner: unknown
+    funding: unknown
+  - id: eu-startups
+    name: EU-Startups
+    website: https://www.eu-startups.com
+    url: https://www.eu-startups.com/feed/
+    type: rss
+    section: startups
+    language: en
+    max_items: 30
+    enabled: true
+    paywall: free
+    teaser_allowed: false
+    owner: Menlo Media S.L.
+    funding: unknown
+    evidence: https://www.eu-startups.com/
+  # Research news
+  - id: ieee-spectrum
+    name: IEEE Spectrum
+    website: https://spectrum.ieee.org
+    url: https://spectrum.ieee.org/feeds/feed.rss
+    type: rss
+    section: research
+    language: en
+    max_items: 30
+    enabled: true
+    paywall: free
+    teaser_allowed: false
+    owner: Institute of Electrical and Electronics Engineers (IEEE)
+    funding: nonprofit_membership
+    evidence: https://en.wikipedia.org/wiki/Institute_of_Electrical_and_Electronics_Engineers
+  - id: radiancefields
+    name: Radiance Fields
+    website: https://radiancefields.com
+    url: https://feeds.radiancefields.com/rss.xml
+    type: rss
+    section: research
+    language: en
+    max_items: 30
+    enabled: true
+    paywall: free
+    teaser_allowed: false
+    owner: unknown
+    funding: unknown

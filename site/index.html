@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily Brief</title>
+  <meta name="description" content="A personal morning paper that takes ten minutes to read, with full source transparency.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preload" href="fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/common.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to today's paper</a>
+
+  <header class="masthead">
+    <div class="masthead-top">
+      <span id="dateline">Loading edition…</span>
+      <span id="edition-number"></span>
+    </div>
+    <h1 class="nameplate"><a href="./">Daily Brief</a></h1>
+    <p class="masthead-sub">
+      <span id="skim-time"></span>
+    </p>
+    <nav class="masthead-nav" aria-label="Edition">
+      <a id="prev-edition" rel="prev" hidden>← Previous edition</a>
+      <a id="next-edition" rel="next" hidden>Next edition →</a>
+      <a id="left-out-link" hidden>What was left out</a>
+      <a href="#about-edition">About this edition</a>
+    </nav>
+    <nav class="site-nav" aria-label="Site">
+      <a href="./" aria-current="page">Today</a>
+      <a href="search.html">Search</a>
+      <a href="saved.html">Saved</a>
+      <a href="sources.html">Sources &amp; method</a>
+      <a href="settings.html">Settings</a>
+    </nav>
+    <details class="calendar" id="calendar" hidden>
+      <summary>Calendar</summary>
+      <div id="calendar-body"></div>
+    </details>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <p id="status" class="status" role="status"></p>
+    <div id="notes" class="notes"></div>
+
+    <section class="front" aria-labelledby="front-title" hidden>
+      <h2 id="front-title" class="visually-hidden">Front page</h2>
+      <div class="lead" id="lead"></div>
+      <div class="secondary" id="secondary"></div>
+    </section>
+
+    <div class="sections" id="sections"></div>
+
+    <section class="papers" id="papers" aria-labelledby="papers-title" hidden>
+      <h2 id="papers-title" class="section-title">Papers</h2>
+      <p class="papers-note">Scores show attention on one platform, not importance or quality. arXiv papers are preprints and have not necessarily been peer reviewed.</p>
+      <div class="paper-groups" id="paper-groups"></div>
+    </section>
+
+    <p class="the-end" id="the-end" hidden>That’s it for today.</p>
+
+    <section class="about-edition" id="about-edition" aria-labelledby="about-title" hidden>
+      <h2 id="about-title" class="section-title">About this edition</h2>
+      <dl class="facts" id="facts"></dl>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Daily Brief shows headlines and links only. Every story belongs to its publisher. No tracking, no cookies. <a href="sources.html">How stories are chosen</a>.</p>
+  </footer>
+</body>
+</html>
