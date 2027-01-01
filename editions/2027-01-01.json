@@ -1,0 +1,566 @@
+{
+ "schema_version": 1,
+ "date": "2027-01-01",
+ "edition_number": 4,
+ "created_at": "2027-01-01T12:52:02+01:00",
+ "timezone": "Europe/Berlin",
+ "config_commit": "97aede92bbd5",
+ "config_url": "https://github.com/davdbrns/daily-brief/blob/97aede92bbd51e627523bde2d3f2bd431255971a/config.yaml",
+ "skim_minutes": 6,
+ "stats": {
+  "sources_checked": 20,
+  "sources_failed": [],
+  "items_found": 468,
+  "items_selected": 26
+ },
+ "front_page": [
+  {
+   "id": "d91ad7c655e9",
+   "title": "Bilanz der Silvesternacht: 2027 startet meist friedlich",
+   "link": "https://www.tagesschau.de/video/video-1709256.html",
+   "source": "tagesschau",
+   "source_id": "tagesschau",
+   "section": "politics",
+   "language": "de",
+   "paywall": "free",
+   "published": "2027-01-01T12:33:02+01:00",
+   "teaser": null,
+   "discussion": null,
+   "reason": "front page: reported by 3 sources",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "source_id": "deutschlandfunk",
+     "title": "Silvester - Deutschland startet größtenteils friedlich ins neue Jahr - einzelne schwerwiegende Vorfälle",
+     "link": "https://www.deutschlandfunk.de/deutschland-startet-groesstenteils-friedlich-ins-neue-jahr-einzelne-schwerwiegende-vorfaelle-100.html",
+     "published": "2027-01-01T12:49:18+01:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "source_id": "handelsblatt",
+     "title": "Jahreswechsel: 2027 startet meist friedlich – Wieder tödliche Böllerunfälle",
+     "link": "https://www.handelsblatt.com/politik/deutschland/jahreswechsel-2027-startet-meist-friedlich-wieder-toedliche-boellerunfaelle/100281374.html",
+     "published": "2027-01-01T12:29:22+01:00"
+    }
+   ]
+  },
+  {
+   "id": "a82e39055591",
+   "title": "Mögliche Sicherheitsmängel - BMW und Mercedes rufen in China rund 772.000 Autos zurück",
+   "link": "https://www.deutschlandfunk.de/bmw-und-mercedes-rufen-in-china-rund-772-000-autos-zurueck-100.html",
+   "source": "Deutschlandfunk",
+   "source_id": "deutschlandfunk",
+   "section": "politics",
+   "language": "de",
+   "paywall": "free",
+   "published": "2027-01-01T12:49:18+01:00",
+   "teaser": null,
+   "discussion": null,
+   "reason": "front page: reported by 2 sources",
+   "also": [
+    {
+     "source": "Handelsblatt",
+     "source_id": "handelsblatt",
+     "title": "Autobauer: BMW und Mercedes müssen in China rund 770.000 Autos zurückrufen",
+     "link": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-bmw-und-mercedes-muessen-in-china-rund-770.000-autos-zurueckrufen/100281358.html",
+     "published": "2027-01-01T09:28:36+01:00"
+    }
+   ]
+  },
+  {
+   "id": "eb711d650e7c",
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "source_id": "bbc-world",
+   "section": "politics",
+   "language": "en",
+   "paywall": "free",
+   "published": "2027-01-01T05:10:27+01:00",
+   "teaser": null,
+   "discussion": null,
+   "reason": "front page: reported by 2 sources",
+   "also": [
+    {
+     "source": "The Guardian",
+     "source_id": "guardian-world",
+     "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+     "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+     "published": "2027-01-01T00:20:27+01:00"
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "politics",
+   "title": "Politics",
+   "stories": [
+    {
+     "id": "b76b0c8cf0a8",
+     "title": "Gazastreifen: Mindestens 14 Tote bei israelischen Angriffen",
+     "link": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html",
+     "source": "tagesschau",
+     "source_id": "tagesschau",
+     "section": "politics",
+     "language": "de",
+     "paywall": "free",
+     "published": "2027-01-01T12:00:49+01:00",
+     "teaser": null,
+     "discussion": null,
+     "reason": "reported by 3 sources",
+     "also": [
+      {
+       "source": "Deutschlandfunk",
+       "source_id": "deutschlandfunk",
+       "title": "Gazastreifen - Mindestens zehn Tote nach israelischen Angriffen auf Palästinensergebiet",
+       "link": "https://www.deutschlandfunk.de/mindestens-zehn-tote-nach-israelischen-angriffen-auf-palaestinensergebiet-100.html",
+       "published": "2027-01-01T12:49:18+01:00"
+      },
+      {
+       "source": "Handelsblatt",
+       "source_id": "handelsblatt",
+       "title": "Nahost: Kreise: Viele Tote bei neuen Angriffen Israels in Gaza",
+       "link": "https://www.handelsblatt.com/politik/international/nahost-kreise-viele-tote-bei-neuen-angriffen-israels-in-gaza/100281361.html",
+       "published": "2027-01-01T12:09:58+01:00"
+      }
+     ]
+    },
+    {
+     "id": "6163cfe9c96d",
+     "title": "Offizielle Gedenkzeremonie ein Jahr nach Brandkatastrophe von Crans-Montana",
+     "link": "https://www.tagesschau.de/video/video-1709260.html",
+     "source": "tagesschau",
+     "source_id": "tagesschau",
+     "section": "politics",
+     "language": "de",
+     "paywall": "free",
+     "published": "2027-01-01T12:34:51+01:00",
+     "teaser": null,
+     "discussion": null,
+     "reason": "reported by 2 sources",
+     "also": [
+      {
+       "source": "Deutschlandfunk",
+       "source_id": "deutschlandfunk",
+       "title": "Schweiz - Gedenkfeier für Opfer von Brand in Crans-Montana vor einem Jahr",
+       "link": "https://www.deutschlandfunk.de/gedenkfeier-fuer-opfer-von-brand-in-crans-montana-vor-einem-jahr-100.html",
+       "published": "2027-01-01T12:49:18+01:00"
+      }
+     ]
+    },
+    {
+     "id": "c8680ccd85fd",
+     "title": "Handelsstreit - China will \"zu gegebener Zeit\" auf US-Autoverbot reagieren",
+     "link": "https://www.deutschlandfunk.de/china-will-zu-gegebener-zeit-auf-us-autoverbot-reagieren-100.html",
+     "source": "Deutschlandfunk",
+     "source_id": "deutschlandfunk",
+     "section": "politics",
+     "language": "de",
+     "paywall": "free",
+     "published": "2027-01-01T12:49:18+01:00",
+     "teaser": null,
+     "discussion": null,
+     "reason": "reported by 2 sources",
+     "also": [
+      {
+       "source": "Handelsblatt",
+       "source_id": "handelsblatt",
+       "title": "Handelsstreit: China will „zu gegebener Zeit“ auf US-Autoverbot reagieren",
+       "link": "https://www.handelsblatt.com/politik/deutschland/handelsstreit-china-will-zu-gegebener-zeit-auf-us-autoverbot-reagieren/100281335.html",
+       "published": "2027-01-01T07:48:18+01:00"
+      }
+     ]
+    },
+    {
+     "id": "9187dc10a2ec",
+     "title": "EU - Milliardenstrafen gegen Tech-Konzerne: Fließt das Geld am Ende wirklich?",
+     "link": "https://www.deutschlandfunk.de/milliardenstrafen-gegen-tech-konzerne-fliesst-das-geld-am-ende-wirklich-100.html",
+     "source": "Deutschlandfunk",
+     "source_id": "deutschlandfunk",
+     "section": "politics",
+     "language": "de",
+     "paywall": "free",
+     "published": "2027-01-01T12:49:18+01:00",
+     "teaser": null,
+     "discussion": null,
+     "reason": "newest from Deutschlandfunk; newer stories hit the source limit",
+     "also": []
+    },
+    {
+     "id": "f6bf4ce18fe7",
+     "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+     "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "source_id": "bbc-world",
+     "section": "politics",
+     "language": "en",
+     "paywall": "free",
+     "published": "2027-01-01T12:03:29+01:00",
+     "teaser": null,
+     "discussion": null,
+     "reason": "newest from BBC News; newer stories hit the source limit",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Business",
+   "stories": [
+    {
+     "id": "a45807d839cf",
+     "title": "Nach US-Angriff: Trump hält sich zu Kuba „alle Optionen offen“",
+     "link": "https://www.handelsblatt.com/politik/international/nach-us-angriff-trump-haelt-sich-zu-kuba-alle-optionen-offen/100281380.html",
+     "source": "Handelsblatt",
+     "source_id": "handelsblatt",
+     "section": "business",
+     "language": "de",
+     "paywall": "partial",
+     "published": "2027-01-01T12:24:45+01:00",
+     "teaser": null,
+     "discussion": null,
+     "reason": "newest in section",
+     "also": []
+    },
+    {
+     "id": "0f2de7275b0e",
+     "title": "Ukraine-Krieg: Trotz Waffenruhe: Kiew meldet sechs getötete Zivilisten",
+     "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-trotz-waffenruhe-kiew-meldet-sechs-getoetete-zivilisten/100281355.html",
+     "source": "Handelsblatt",
+     "source_id": "handelsblatt",
+     "section": "business",
+     "language": "de",
+     "paywall": "partial",
+     "published": "2027-01-01T12:10:13+01:00",
+     "teaser": null,
+     "discussion": null,
+     "reason": "2nd newest in section",
+     "also": []
+    },
+    {
+     "id": "07123b4f6db2",
+     "title": "Energy bills rise for millions as price cap jumps by 26%",
+     "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "source_id": "bbc-business",
+     "section": "business",
+     "language": "en",
+     "paywall": "free",
+     "published": "2027-01-01T11:43:50+01:00",
+     "teaser": null,
+     "discussion": null,
+     "reason": "newest from BBC News; newer stories hit the source limit",
+     "also": []
+    },
+    {
+     "id": "afa3aa989e2c",
+     "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+     "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+     "source": "CNBC",
+     "source_id": "cnbc-business",
+     "section": "business",
+     "language": "en",
+     "paywall": "partial",
+     "published": "2026-12-31T22:18:13+01:00",
+     "teaser": null,
+     "discussion": null,
+     "reason": "newest from CNBC; newer stories hit the source limit",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "Tech",
+   "stories": [
+    {
+     "id": "c948d24288f5",
+     "title": "heise-Angebot: iX-Workshop: Grundlagen und Prinzipien eines modernen IT-Managements",
+     "link": "https://www.heise.de/news/iX-Workshop-Grundlagen-und-Prinzipien-eines-modernen-IT-Managements-11550529.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise online",
+     "source_id": "heise",
+     "section": "tech",
+     "language": "de",
+     "paywall": "partial",
+     "published": "2027-01-01T10:00:00+01:00",
+     "teaser": "Dieser iX-Workshop vermittelt Best Practices zum Auf- oder Ausbau einer effektiven und erfolgreichen IT-Strategie.",
+     "discussion": null,
+     "reason": "newest in section",
+     "also": []
+    },
+    {
+     "id": "86cd24fff288",
+     "title": "Neu in .NET 11.0 [4]: Der Aufbau von .NET 11.0",
+     "link": "https://www.heise.de/blog/Neu-in-NET-11-0-4-Der-Aufbau-von-NET-11-0-11569383.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise online",
+     "source_id": "heise",
+     "section": "tech",
+     "language": "de",
+     "paywall": "partial",
+     "published": "2027-01-01T09:00:00+01:00",
+     "teaser": "Die asynchrone Runtime, die CoreCLR für Android, iOS und Mac Catalyst und eine Projektvorlage für MCP-Server sind neu in .NET 11.0.",
+     "discussion": null,
+     "reason": "2nd newest in section",
+     "also": []
+    },
+    {
+     "id": "32cc0a7aa8e2",
+     "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+     "link": "https://github.com/openai/codex/issues/71902",
+     "source": "Hacker News",
+     "source_id": "hackernews",
+     "section": "tech",
+     "language": "en",
+     "paywall": "unknown",
+     "published": "2027-01-01T08:21:10+01:00",
+     "teaser": null,
+     "discussion": "https://news.ycombinator.com/item?id=51143884",
+     "reason": "3rd newest in section",
+     "also": []
+    },
+    {
+     "id": "e147d5792052",
+     "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+     "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+     "source": "Hacker News",
+     "source_id": "hackernews",
+     "section": "tech",
+     "language": "en",
+     "paywall": "unknown",
+     "published": "2027-01-01T06:54:22+01:00",
+     "teaser": null,
+     "discussion": "https://news.ycombinator.com/item?id=51143406",
+     "reason": "newest from Hacker News; newer stories hit the source limit",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "startups",
+   "title": "Startups",
+   "stories": [
+    {
+     "id": "c57326451c25",
+     "title": "The government squeezes in one more startup stake before 2027",
+     "link": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+     "source": "TechCrunch",
+     "source_id": "techcrunch",
+     "section": "startups",
+     "language": "en",
+     "paywall": "free",
+     "published": "2027-01-01T01:27:13+01:00",
+     "teaser": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+     "discussion": null,
+     "reason": "newest in section",
+     "also": []
+    },
+    {
+     "id": "c0d9030908fd",
+     "title": "AI is coming up with math that even experts find strange",
+     "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+     "source": "TechCrunch",
+     "source_id": "techcrunch",
+     "section": "startups",
+     "language": "en",
+     "paywall": "free",
+     "published": "2026-12-31T20:27:58+01:00",
+     "teaser": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+     "discussion": null,
+     "reason": "2nd newest in section",
+     "also": []
+    },
+    {
+     "id": "2bba3c0a4bcd",
+     "title": "Weekly funding round-up! All of the European startup funding rounds we tracked this week (Dec. 21 – Dec. 31)",
+     "link": "https://www.eu-startups.com/2026/12/weekly-funding-round-up-all-of-the-european-startup-funding-rounds-we-tracked-this-week-dec-21-dec-31/",
+     "source": "EU-Startups",
+     "source_id": "eu-startups",
+     "section": "startups",
+     "language": "en",
+     "paywall": "free",
+     "published": "2026-12-31T16:56:33+01:00",
+     "teaser": null,
+     "discussion": null,
+     "reason": "newest from EU-Startups; newer stories hit the source limit",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "title": "Research news",
+   "stories": [
+    {
+     "id": "2c4195122aba",
+     "title": "Ronski Adds Python Scripting to 360 Splat Pro v1.6.0",
+     "link": "https://radiancefields.com/ronski-adds-python-scripting-to-360-splat-pro-v1-6-0",
+     "source": "Radiance Fields",
+     "source_id": "radiancefields",
+     "section": "research",
+     "language": "en",
+     "paywall": "free",
+     "published": "2026-12-31T20:07:25+01:00",
+     "teaser": null,
+     "discussion": null,
+     "reason": "newest in section",
+     "also": []
+    },
+    {
+     "id": "a17bb9f052d4",
+     "title": "Postshot 1.1.1852 Adds an Edit Selected Splats Tool",
+     "link": "https://radiancefields.com/postshot-1-1-1852-adds-an-edit-selected-splats-tool",
+     "source": "Radiance Fields",
+     "source_id": "radiancefields",
+     "section": "research",
+     "language": "en",
+     "paywall": "free",
+     "published": "2026-12-31T20:07:25+01:00",
+     "teaser": null,
+     "discussion": null,
+     "reason": "2nd newest in section",
+     "also": []
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "my_field",
+   "title": "My field",
+   "note": null,
+   "papers": [
+    {
+     "arxiv_id": "2612.50084",
+     "title": "Heterogeneous Multi-Robot Air-Ground Collaborative SLAM",
+     "link": "https://arxiv.org/abs/2612.50084",
+     "authors": [
+      "Haichuan Li"
+     ],
+     "submitted": "2026-12-31T09:56:56+01:00",
+     "category": "cs.RO",
+     "venue": null,
+     "preprint": true,
+     "score": null,
+     "score_source": "arXiv query match, no score",
+     "retrieved": "2027-01-01T12:52:02+01:00",
+     "reason": "matches “collaborative SLAM”"
+    },
+    {
+     "arxiv_id": "2612.49609",
+     "title": "Online-Instant2DGS: Persistent, Oriented, and Transactional 2D Gaussian Splatting for High-Speed Online Surface Mapping",
+     "link": "https://arxiv.org/abs/2612.49609",
+     "authors": [
+      "Junlin Dai"
+     ],
+     "submitted": "2026-12-31T03:28:18+01:00",
+     "category": "cs.CV",
+     "venue": null,
+     "preprint": true,
+     "score": null,
+     "score_source": "arXiv query match, no score",
+     "retrieved": "2027-01-01T12:52:02+01:00",
+     "reason": "matches “gaussian splatting AND SLAM”"
+    }
+   ]
+  },
+  {
+   "id": "trending",
+   "title": "Trending in CS",
+   "note": null,
+   "papers": [
+    {
+     "arxiv_id": "2612.45409",
+     "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+     "link": "https://arxiv.org/abs/2612.45409",
+     "authors": [
+      "Yanghao Wang",
+      "Hongrui Wang",
+      "Dong Liang",
+      "Yiling Kuang",
+      "Bowen Dong",
+      "Rongjin Guo",
+      "Leung Ka Chun",
+      "Yunqiao Yang",
+      "Jiale Yuan",
+      "Huankang Guan",
+      "Yuyang He",
+      "Xinyu Fu",
+      "Yang Bo",
+      "Tianyu Huang",
+      "Kien T. Pham",
+      "Chenyang Lei",
+      "Suiyun Zhang",
+      "Yuhao Liu",
+      "Rui Liu",
+      "Long Chen"
+     ],
+     "submitted": "2026-12-28T19:57:04+01:00",
+     "category": "cs.CV",
+     "venue": null,
+     "preprint": true,
+     "score": 1.0,
+     "score_source": "normalized attention: Hugging Face 112 upvotes → 1.00",
+     "retrieved": "2027-01-01T12:52:02+01:00",
+     "reason": "trending on Hugging Face"
+    },
+    {
+     "arxiv_id": "2612.47164",
+     "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+     "link": "https://arxiv.org/abs/2612.47164",
+     "authors": [
+      "Suhwan Choi",
+      "Jaeyoon Jung",
+      "Seonghu Jeon",
+      "Woojin Cheong",
+      "MinSeo Kim",
+      "Tongmin Kim",
+      "Jin Hyeon Kim",
+      "Junsu Kim",
+      "Kyochul Jang",
+      "Junhyeok Choi",
+      "Hyunkoo Lee",
+      "Seungryong Kim",
+      "Youngjae Yu",
+      "Sunghwan Hong",
+      "Yunsung Lee"
+     ],
+     "submitted": "2026-12-29T19:51:40+01:00",
+     "category": "cs.RO",
+     "venue": null,
+     "preprint": true,
+     "score": 0.98,
+     "score_source": "normalized attention: Hugging Face 110 upvotes → 0.98",
+     "retrieved": "2027-01-01T12:52:02+01:00",
+     "reason": "trending on Hugging Face"
+    },
+    {
+     "arxiv_id": "2612.44245",
+     "title": "When Agents Can Rewrite Model Weights",
+     "link": "https://arxiv.org/abs/2612.44245",
+     "authors": [
+      "Yutao Sun",
+      "Yue Xu",
+      "Mingshuai Chen",
+      "Tiancheng Zhao"
+     ],
+     "submitted": "2026-12-28T05:45:56+01:00",
+     "category": "cs.AI",
+     "venue": null,
+     "preprint": true,
+     "score": 0.81,
+     "score_source": "normalized attention: Hugging Face 91 upvotes → 0.81",
+     "retrieved": "2027-01-01T12:52:02+01:00",
+     "reason": "trending on Hugging Face"
+    }
+   ]
+  },
+  {
+   "id": "rising",
+   "title": "Rising in CS",
+   "note": "Appears on Monday only.",
+   "papers": []
+  }
+ ],
+ "notes": []
+}
