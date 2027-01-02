@@ -2,144 +2,144 @@
  "sources": {
   "tagesschau": {
    "name": "tagesschau",
-   "last_attempt": "2027-01-01T12:52:02+01:00",
-   "last_success": "2027-01-01T12:52:02+01:00",
+   "last_attempt": "2027-01-02T11:51:16+01:00",
+   "last_success": "2027-01-02T11:51:16+01:00",
    "last_error": null,
    "items": 40
   },
   "deutschlandfunk": {
    "name": "Deutschlandfunk",
-   "last_attempt": "2027-01-01T12:52:02+01:00",
-   "last_success": "2027-01-01T12:52:02+01:00",
+   "last_attempt": "2027-01-02T11:51:16+01:00",
+   "last_success": "2027-01-02T11:51:16+01:00",
    "last_error": null,
-   "items": 30
+   "items": 23
   },
   "bbc-world": {
    "name": "BBC News",
-   "last_attempt": "2027-01-01T12:52:02+01:00",
-   "last_success": "2027-01-01T12:52:02+01:00",
+   "last_attempt": "2027-01-02T11:51:16+01:00",
+   "last_success": "2027-01-02T11:51:16+01:00",
    "last_error": null,
-   "items": 37
+   "items": 40
   },
   "guardian-world": {
    "name": "The Guardian",
-   "last_attempt": "2027-01-01T12:52:02+01:00",
-   "last_success": "2027-01-01T12:52:02+01:00",
+   "last_attempt": "2027-01-02T11:51:16+01:00",
+   "last_success": "2027-01-02T11:51:16+01:00",
    "last_error": null,
    "items": 40
   },
   "tagesschau-wirtschaft": {
    "name": "tagesschau",
-   "last_attempt": "2027-01-01T12:52:02+01:00",
-   "last_success": "2027-01-01T12:52:02+01:00",
+   "last_attempt": "2027-01-02T11:51:16+01:00",
+   "last_success": "2027-01-02T11:51:16+01:00",
    "last_error": null,
-   "items": 28
+   "items": 30
   },
   "bbc-business": {
    "name": "BBC News",
-   "last_attempt": "2027-01-01T12:52:02+01:00",
-   "last_success": "2027-01-01T12:52:02+01:00",
+   "last_attempt": "2027-01-02T11:51:16+01:00",
+   "last_success": "2027-01-02T11:51:16+01:00",
    "last_error": null,
    "items": 30
   },
   "handelsblatt": {
    "name": "Handelsblatt",
-   "last_attempt": "2027-01-01T12:52:02+01:00",
-   "last_success": "2027-01-01T12:52:02+01:00",
+   "last_attempt": "2027-01-02T11:51:16+01:00",
+   "last_success": "2027-01-02T11:51:16+01:00",
    "last_error": null,
    "items": 30
   },
   "cnbc-business": {
    "name": "CNBC",
-   "last_attempt": "2027-01-01T12:52:02+01:00",
-   "last_success": "2027-01-01T12:52:02+01:00",
+   "last_attempt": "2027-01-02T11:51:16+01:00",
+   "last_success": "2027-01-02T11:51:16+01:00",
    "last_error": null,
    "items": 30
   },
   "heise": {
    "name": "heise online",
-   "last_attempt": "2027-01-01T12:52:02+01:00",
-   "last_success": "2027-01-01T12:52:02+01:00",
+   "last_attempt": "2027-01-02T11:51:16+01:00",
+   "last_success": "2027-01-02T11:51:16+01:00",
    "last_error": null,
    "items": 40
   },
   "arstechnica": {
    "name": "Ars Technica",
-   "last_attempt": "2027-01-01T12:52:02+01:00",
-   "last_success": "2027-01-01T12:52:02+01:00",
+   "last_attempt": "2027-01-02T11:51:16+01:00",
+   "last_success": "2027-01-02T11:51:16+01:00",
    "last_error": null,
    "items": 20
   },
   "theverge": {
    "name": "The Verge",
-   "last_attempt": "2027-01-01T12:52:02+01:00",
-   "last_success": "2027-01-01T12:52:02+01:00",
+   "last_attempt": "2027-01-02T11:51:16+01:00",
+   "last_success": "2027-01-02T11:51:16+01:00",
    "last_error": null,
    "items": 10
   },
   "hackernews": {
    "name": "Hacker News",
-   "last_attempt": "2027-01-01T12:52:02+01:00",
-   "last_success": "2027-01-01T12:52:02+01:00",
+   "last_attempt": "2027-01-02T11:51:16+01:00",
+   "last_success": "2027-01-02T11:51:16+01:00",
    "last_error": null,
-   "items": 19
+   "items": 20
   },
   "techcrunch": {
    "name": "TechCrunch",
-   "last_attempt": "2027-01-01T12:52:02+01:00",
-   "last_success": "2027-01-01T12:52:02+01:00",
+   "last_attempt": "2027-01-02T11:51:16+01:00",
+   "last_success": "2027-01-02T11:51:16+01:00",
    "last_error": null,
    "items": 20
   },
   "sifted": {
    "name": "Sifted",
-   "last_attempt": "2027-01-01T12:52:02+01:00",
-   "last_success": "2027-01-01T12:52:02+01:00",
+   "last_attempt": "2027-01-02T11:51:16+01:00",
+   "last_success": "2027-01-02T11:51:16+01:00",
    "last_error": null,
    "items": 24
   },
   "eu-startups": {
    "name": "EU-Startups",
-   "last_attempt": "2027-01-01T12:52:02+01:00",
-   "last_success": "2027-01-01T12:52:02+01:00",
+   "last_attempt": "2027-01-02T11:51:16+01:00",
+   "last_success": "2027-01-02T11:51:16+01:00",
    "last_error": null,
    "items": 10
   },
   "ieee-spectrum": {
    "name": "IEEE Spectrum",
-   "last_attempt": "2027-01-01T12:52:02+01:00",
-   "last_success": "2027-01-01T12:52:02+01:00",
+   "last_attempt": "2027-01-02T11:51:16+01:00",
+   "last_success": "2027-01-02T11:51:16+01:00",
    "last_error": null,
    "items": 30
   },
   "radiancefields": {
    "name": "Radiance Fields",
-   "last_attempt": "2027-01-01T12:52:02+01:00",
-   "last_success": "2027-01-01T12:52:02+01:00",
+   "last_attempt": "2027-01-02T11:51:16+01:00",
+   "last_success": "2027-01-02T11:51:16+01:00",
    "last_error": null,
    "items": 30
   },
   "arxiv": {
    "name": "arXiv API",
-   "last_attempt": "2027-01-01T12:52:02+01:00",
-   "last_success": "2027-01-01T12:52:02+01:00",
+   "last_attempt": "2027-01-02T11:51:16+01:00",
+   "last_success": "2027-01-02T11:51:16+01:00",
    "last_error": null,
    "items": 4
   },
   "huggingface-papers": {
    "name": "Hugging Face Daily Papers",
-   "last_attempt": "2027-01-01T12:52:02+01:00",
-   "last_success": "2027-01-01T12:52:02+01:00",
+   "last_attempt": "2027-01-02T11:51:16+01:00",
+   "last_success": "2027-01-02T11:51:16+01:00",
    "last_error": null,
-   "items": 98
+   "items": 97
   },
   "hackernews-arxiv": {
    "name": "Hacker News (arXiv links)",
-   "last_attempt": "2027-01-01T12:52:02+01:00",
-   "last_success": "2027-01-01T12:52:02+01:00",
+   "last_attempt": "2027-01-02T11:51:16+01:00",
+   "last_success": "2027-01-02T11:51:16+01:00",
    "last_error": null,
    "items": 11
   }
  },
- "updated": "2027-01-01T12:52:02+01:00"
+ "updated": "2027-01-02T11:51:16+01:00"
 }

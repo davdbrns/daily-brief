@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated": "2027-01-01T12:52:02+01:00",
+ "updated": "2027-01-02T11:51:16+01:00",
  "editions": [
   {
    "date": "2026-12-29",
@@ -25,6 +25,12 @@
    "edition_number": 4,
    "stories": 21,
    "papers": 5
+  },
+  {
+   "date": "2027-01-02",
+   "edition_number": 5,
+   "stories": 20,
+   "papers": 3
   }
  ],
  "search_months": [

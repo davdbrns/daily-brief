@@ -1,0 +1,489 @@
+{
+ "schema_version": 1,
+ "date": "2027-01-02",
+ "edition_number": 5,
+ "created_at": "2027-01-02T11:51:16+01:00",
+ "timezone": "Europe/Berlin",
+ "config_commit": "97aede92bbd5",
+ "config_url": "https://github.com/davdbrns/daily-brief/blob/97aede92bbd51e627523bde2d3f2bd431255971a/config.yaml",
+ "skim_minutes": 6,
+ "stats": {
+  "sources_checked": 20,
+  "sources_failed": [],
+  "items_found": 467,
+  "items_selected": 23
+ },
+ "front_page": [
+  {
+   "id": "734396958a15",
+   "title": "Ein Jahr nach dem Brandunglück in Crans-Montana",
+   "link": "https://www.tagesschau.de/tagesthemen/video-1709518.html",
+   "source": "tagesschau",
+   "source_id": "tagesschau",
+   "section": "politics",
+   "language": "de",
+   "paywall": "free",
+   "published": "2027-01-01T23:27:37+01:00",
+   "teaser": null,
+   "discussion": null,
+   "reason": "front page: reported by 2 sources",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "source_id": "deutschlandfunk",
+     "title": "Schweiz - Gedenkfeier für Opfer von Brand in Crans-Montana vor einem Jahr",
+     "link": "https://www.deutschlandfunk.de/gedenkfeier-fuer-opfer-von-brand-in-crans-montana-vor-einem-jahr-108.html",
+     "published": "2027-01-02T11:46:07+01:00"
+    }
+   ]
+  },
+  {
+   "id": "b8c16b8faaa4",
+   "title": "Gleichstellung - Frauenanteil in Dax-Vorständen steigt auf Höchststand - bleibt jedoch unter 30 Prozent",
+   "link": "https://www.deutschlandfunk.de/frauenanteil-in-dax-vorstaenden-steigt-auf-hoechststand-bleibt-jedoch-unter-30-prozent-100.html",
+   "source": "Deutschlandfunk",
+   "source_id": "deutschlandfunk",
+   "section": "politics",
+   "language": "de",
+   "paywall": "free",
+   "published": "2027-01-02T11:46:07+01:00",
+   "teaser": null,
+   "discussion": null,
+   "reason": "front page: reported by 2 sources",
+   "also": [
+    {
+     "source": "Handelsblatt",
+     "source_id": "handelsblatt",
+     "title": "Spitzenpositionen: Frauenanteil in Dax-Vorständen steigt auf Rekordhoch",
+     "link": "https://www.handelsblatt.com/politik/deutschland/karriere-frauenanteil-in-dax-vorstaenden-steigt-auf-rekordhoch/100281476.html",
+     "published": "2027-01-02T10:28:53+01:00"
+    }
+   ]
+  },
+  {
+   "id": "52578204939c",
+   "title": "+++ Nahost-Konflikt +++: US-Militär setzt „Superbombe“ MOAB im Iran ein",
+   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-us-militaer-setzt-superbombe-moab-im-iran-ein/100136895.html",
+   "source": "Handelsblatt",
+   "source_id": "handelsblatt",
+   "section": "business",
+   "language": "de",
+   "paywall": "partial",
+   "published": "2027-01-02T11:36:00+01:00",
+   "teaser": null,
+   "discussion": null,
+   "reason": "front page: among the newest stories across sections",
+   "also": []
+  }
+ ],
+ "sections": [
+  {
+   "id": "politics",
+   "title": "Politics",
+   "stories": [
+    {
+     "id": "886dc129b8d0",
+     "title": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
+     "link": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
+     "source": "tagesschau",
+     "source_id": "tagesschau",
+     "section": "politics",
+     "language": "de",
+     "paywall": "free",
+     "published": "2027-01-01T20:52:14+01:00",
+     "teaser": null,
+     "discussion": null,
+     "reason": "reported by 2 sources",
+     "also": [
+      {
+       "source": "Deutschlandfunk",
+       "source_id": "deutschlandfunk",
+       "title": "Unwetter - Sturmtief sorgt für Probleme in Baden-Württemberg, Schweiz und Frankreich",
+       "link": "https://www.deutschlandfunk.de/sturmtief-sorgt-fuer-probleme-in-baden-wuerttemberg-schweiz-und-frankreich-102.html",
+       "published": "2027-01-02T11:46:07+01:00"
+      }
+     ]
+    },
+    {
+     "id": "ad8e375e40c0",
+     "title": "Russlands Krieg - Neujahrs-Waffenruhe in der Ukraine endet - Luftalarm ausgerufen",
+     "link": "https://www.deutschlandfunk.de/neujahrs-waffenruhe-in-der-ukraine-endet-luftalarm-ausgerufen-116.html",
+     "source": "Deutschlandfunk",
+     "source_id": "deutschlandfunk",
+     "section": "politics",
+     "language": "de",
+     "paywall": "free",
+     "published": "2027-01-02T11:46:07+01:00",
+     "teaser": null,
+     "discussion": null,
+     "reason": "reported by 2 sources",
+     "also": [
+      {
+       "source": "Handelsblatt",
+       "source_id": "handelsblatt",
+       "title": "Ukraine-Krieg: Erster Luftalarm nach Neujahrs-Waffenruhe in der Ukraine",
+       "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-erster-luftalarm-nach-neujahrs-waffenruhe-in-der-ukraine/100281455.html",
+       "published": "2027-01-02T05:49:28+01:00"
+      }
+     ]
+    },
+    {
+     "id": "e19a31bb95c2",
+     "title": "Krieg gegen die Ukraine: Waffenruhe endet - Raketenalarm ausgelöst",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html",
+     "source": "tagesschau",
+     "source_id": "tagesschau",
+     "section": "politics",
+     "language": "de",
+     "paywall": "free",
+     "published": "2027-01-02T06:47:44+01:00",
+     "teaser": null,
+     "discussion": null,
+     "reason": "reported by 2 sources",
+     "also": [
+      {
+       "source": "Handelsblatt",
+       "source_id": "handelsblatt",
+       "title": "Ukraine-Krieg: Neujahrs-Waffenruhe in der Ukraine beendet",
+       "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-neujahrs-waffenruhe-in-der-ukraine-beendet/100281355.html",
+       "published": "2027-01-01T22:43:39+01:00"
+      }
+     ]
+    },
+    {
+     "id": "121a165a15c3",
+     "title": "Nahost - US-israelische Großoffensive gegen den Iran - Staatsmedien melden mindestens 25 Tote",
+     "link": "https://www.deutschlandfunk.de/us-israelische-grossoffensive-gegen-den-iran-staatsmedien-melden-mindestens-25-tote-100.html",
+     "source": "Deutschlandfunk",
+     "source_id": "deutschlandfunk",
+     "section": "politics",
+     "language": "de",
+     "paywall": "free",
+     "published": "2027-01-02T11:46:07+01:00",
+     "teaser": null,
+     "discussion": null,
+     "reason": "newest from Deutschlandfunk; newer stories hit the source limit",
+     "also": []
+    },
+    {
+     "id": "b155cd4e44d0",
+     "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
+     "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+     "source": "The Guardian",
+     "source_id": "guardian-world",
+     "section": "politics",
+     "language": "en",
+     "paywall": "free",
+     "published": "2027-01-02T11:28:16+01:00",
+     "teaser": null,
+     "discussion": null,
+     "reason": "newest from The Guardian; newer stories hit the source limit",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Business",
+   "stories": [
+    {
+     "id": "a6c0fa3c240c",
+     "title": "Iran-Krieg: Neue Phase im Iran-Krieg - Oberster Führer im Visier",
+     "link": "https://www.handelsblatt.com/politik/international/iran-krieg-neue-phase-im-iran-krieg-oberster-fuehrer-im-visier/100281425.html",
+     "source": "Handelsblatt",
+     "source_id": "handelsblatt",
+     "section": "business",
+     "language": "de",
+     "paywall": "partial",
+     "published": "2027-01-02T11:33:14+01:00",
+     "teaser": null,
+     "discussion": null,
+     "reason": "newest in section",
+     "also": []
+    },
+    {
+     "id": "b0378628162f",
+     "title": "Migration: Vox-Chef Santiago Abascal will Spanien abschotten – Wie weit kann er damit kommen?",
+     "link": "https://www.handelsblatt.com/politik/international/santiago-abascal-der-vox-chef-moechte-spanien-abschotten.-wie-weit-kommt-er/100276707.html",
+     "source": "Handelsblatt",
+     "source_id": "handelsblatt",
+     "section": "business",
+     "language": "de",
+     "paywall": "partial",
+     "published": "2027-01-02T11:30:43+01:00",
+     "teaser": null,
+     "discussion": null,
+     "reason": "2nd newest in section",
+     "also": []
+    },
+    {
+     "id": "9fd820860779",
+     "title": "Mindestlohn auf 14,60 Euro gestiegen",
+     "link": "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html",
+     "source": "tagesschau",
+     "source_id": "tagesschau-wirtschaft",
+     "section": "business",
+     "language": "de",
+     "paywall": "free",
+     "published": "2027-01-01T15:54:06+01:00",
+     "teaser": null,
+     "discussion": null,
+     "reason": "newest from tagesschau; newer stories hit the source limit",
+     "also": []
+    },
+    {
+     "id": "fe6a76fb2e07",
+     "title": "Nach Auslaufen des \"Tankrabatts\" - Preise für Benzin und Diesel gestiegen",
+     "link": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html",
+     "source": "tagesschau",
+     "source_id": "tagesschau-wirtschaft",
+     "section": "business",
+     "language": "de",
+     "paywall": "free",
+     "published": "2027-01-01T14:16:06+01:00",
+     "teaser": null,
+     "discussion": null,
+     "reason": "newest from tagesschau; newer stories hit the source limit",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "Tech",
+   "stories": [
+    {
+     "id": "967f4956cff0",
+     "title": "D-You-Wallet der Bundesregierung offiziell gestartet",
+     "link": "https://www.heise.de/news/D-You-Wallet-der-Bundesregierung-offiziell-gestartet-11574342.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise online",
+     "source_id": "heise",
+     "section": "tech",
+     "language": "de",
+     "paywall": "partial",
+     "published": "2027-01-02T11:22:00+01:00",
+     "teaser": "Die umstrittene offizielle digitale Brieftasche der Bundesregierung ist seit dem Morgen in den iOS- und Android-App Stores verfügbar.",
+     "discussion": null,
+     "reason": "newest in section",
+     "also": []
+    },
+    {
+     "id": "fb663639cd2c",
+     "title": "heise-Angebot: iX-Workshop: IT-Umgebungen mit Microsoft Defender XDR vor Angriffen schützen",
+     "link": "https://www.heise.de/news/iX-Workshop-IT-Umgebungen-mit-Microsoft-Defender-XDR-vor-Angriffen-schuetzen-11550541.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise online",
+     "source_id": "heise",
+     "section": "tech",
+     "language": "de",
+     "paywall": "partial",
+     "published": "2027-01-02T10:00:00+01:00",
+     "teaser": "XDR ist ein unverzichtbarer Bestandteil moderner Sicherheitsstrategien ‒ Prävention, Erkennung und Abwehr von Cyberangriffen mit Microsoft Defender XDR.",
+     "discussion": null,
+     "reason": "2nd newest in section",
+     "also": []
+    },
+    {
+     "id": "020ae5a193fc",
+     "title": "Blood language: More sweat and tears than proper benchmarking",
+     "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+     "source": "Hacker News",
+     "source_id": "hackernews",
+     "section": "tech",
+     "language": "en",
+     "paywall": "unknown",
+     "published": "2027-01-02T06:49:21+01:00",
+     "teaser": null,
+     "discussion": "https://news.ycombinator.com/item?id=51156787",
+     "reason": "3rd newest in section",
+     "also": []
+    },
+    {
+     "id": "c270a114198d",
+     "title": "Stewart Brand has died",
+     "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+     "source": "Hacker News",
+     "source_id": "hackernews",
+     "section": "tech",
+     "language": "en",
+     "paywall": "unknown",
+     "published": "2027-01-02T03:42:33+01:00",
+     "teaser": null,
+     "discussion": "https://news.ycombinator.com/item?id=51155532",
+     "reason": "newest from Hacker News; newer stories hit the source limit",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "startups",
+   "title": "Startups",
+   "stories": [
+    {
+     "id": "ade22c93c6bf",
+     "title": "How to regain control of your feed if you’re sticking with social media",
+     "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+     "source": "TechCrunch",
+     "source_id": "techcrunch",
+     "section": "startups",
+     "language": "en",
+     "paywall": "free",
+     "published": "2027-01-01T19:00:00+01:00",
+     "teaser": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for…",
+     "discussion": null,
+     "reason": "newest in section",
+     "also": []
+    },
+    {
+     "id": "6e41c9fcf626",
+     "title": "SPACs are back, and robot makers are lining up to use them",
+     "link": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+     "source": "TechCrunch",
+     "source_id": "techcrunch",
+     "section": "startups",
+     "language": "en",
+     "paywall": "free",
+     "published": "2027-01-01T18:00:00+01:00",
+     "teaser": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+     "discussion": null,
+     "reason": "2nd newest in section",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "title": "Research news",
+   "stories": [
+    {
+     "id": "d38cef7fd9cd",
+     "title": "UT Austin Lab Brings Gaussian Splats to Omeka S",
+     "link": "https://radiancefields.com/ut-austin-lab-brings-gaussian-splats-to-omeka-s",
+     "source": "Radiance Fields",
+     "source_id": "radiancefields",
+     "section": "research",
+     "language": "en",
+     "paywall": "free",
+     "published": "2027-01-01T22:07:25+01:00",
+     "teaser": null,
+     "discussion": null,
+     "reason": "newest in section",
+     "also": []
+    },
+    {
+     "id": "2c030d42b5d9",
+     "title": "The Trillion-Dollar Dead Heat in R&D Spending",
+     "link": "https://spectrum.ieee.org/rd-spending",
+     "source": "IEEE Spectrum",
+     "source_id": "ieee-spectrum",
+     "section": "research",
+     "language": "en",
+     "paywall": "free",
+     "published": "2027-01-01T15:00:02+01:00",
+     "teaser": null,
+     "discussion": null,
+     "reason": "2nd newest in section",
+     "also": []
+    }
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "id": "my_field",
+   "title": "My field",
+   "note": null,
+   "papers": []
+  },
+  {
+   "id": "trending",
+   "title": "Trending in CS",
+   "note": null,
+   "papers": [
+    {
+     "arxiv_id": "2612.49265",
+     "title": "code-vad: Explainable Pure-Code Streaming Voice Activity Detection in 18 KiB of C99",
+     "link": "https://arxiv.org/abs/2612.49265",
+     "authors": [
+      "Jiasheng Zhuang",
+      "Yuan-Hang Zhang",
+      "Xinghan Chen"
+     ],
+     "submitted": "2026-12-30T20:44:30+01:00",
+     "category": "cs.SD",
+     "venue": null,
+     "preprint": true,
+     "score": 1.0,
+     "score_source": "normalized attention: Hacker News 240 points → 1.00",
+     "retrieved": "2027-01-02T11:51:16+01:00",
+     "reason": "trending on Hacker News"
+    },
+    {
+     "arxiv_id": "2612.48821",
+     "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+     "link": "https://arxiv.org/abs/2612.48821",
+     "authors": [
+      "Yuhan Guo",
+      "Pengfei Wang",
+      "Qiankun Shi",
+      "Feng Ji",
+      "Wang Qi",
+      "Yidong He",
+      "Sicong Xie",
+      "Guannan Zhang",
+      "Xin Jin",
+      "Wenjun Zeng"
+     ],
+     "submitted": "2026-12-30T17:41:39+01:00",
+     "category": "cs.CL",
+     "venue": null,
+     "preprint": true,
+     "score": 0.88,
+     "score_source": "normalized attention: Hugging Face 107 upvotes → 0.88",
+     "retrieved": "2027-01-02T11:51:16+01:00",
+     "reason": "trending on Hugging Face"
+    },
+    {
+     "arxiv_id": "2612.48994",
+     "title": "Omni Agents' Last Exam",
+     "link": "https://arxiv.org/abs/2612.48994",
+     "authors": [
+      "Jiahao Wang",
+      "Yize Zhang",
+      "Yukai Huang",
+      "Tong Wu",
+      "Qize Yang",
+      "Jiafu Tang",
+      "Zhongmou Ji",
+      "Jiaming Wang",
+      "An Ping",
+      "Junxian Zhang",
+      "Yinlong Zhou",
+      "Siyi Xie",
+      "Bofan Hua",
+      "Yiyan Ji",
+      "Jiangtao Wu",
+      "Yuxuan Wang",
+      "Jin Xu",
+      "Dayiheng Liu",
+      "Jiaheng Liu"
+     ],
+     "submitted": "2026-12-30T18:58:45+01:00",
+     "category": "cs.CV",
+     "venue": null,
+     "preprint": true,
+     "score": 0.88,
+     "score_source": "normalized attention: Hugging Face 107 upvotes → 0.88",
+     "retrieved": "2027-01-02T11:51:16+01:00",
+     "reason": "trending on Hugging Face"
+    }
+   ]
+  },
+  {
+   "id": "rising",
+   "title": "Rising in CS",
+   "note": "Appears on Monday only.",
+   "papers": []
+  }
+ ],
+ "notes": []
+}
